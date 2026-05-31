@@ -1,0 +1,28 @@
+Alternator/three Phase AC Generator/Synchronous Generator
+Introduction
+Synchronous generators are the primary source of electrical energy we consume today. It is a kind of generators which converts mechanical energy into alternating electrical energy. It is also known as synchronous generator or AC generator. They supply the electric power used by all sectors of modern societies: industrial, commercial, agricultural, and domestic.
+Construction
+Alternator has two main parts: (i) Stator and (ii) Rotor.
+Stator:
+It is the stationary part of the machine in which working emf is produced. It is built up of sheet –steel laminations having slots on its outer periphery. A 3-phase winding is placed in these slots and serves as the armature winding of the alternator. The armature winding is always connected in star and the neutral is connected to ground.
+Rotor
+It carries a field winding which is supplied with dc supply through 2-slip rings by a separate dc source. Rotor construction is of 2 types.
+(i) Salient pole type
+(ii) Non salient pole type
+Salient pole type rotor
+Poles are mounted on a large circular steel frame which is fixed to the shaft of the alternator. The individual field pole windings are connected in series in such a way that when the field winding is energized by the dc exciter, adjacent poles have opposite polarities. Low and medium speed alternators(100-1500 rpm) have salient pole type rotor. As the rotor speed is lower, more number of poles are required to attain the required frequency. (Ns = 120f / P). Typically number of salient poles is between 4 to 60.
+Prepared by Balaram Das, EE & EEE Dept., GIET University, Gunupur Page 2
+Salient pole synchronous generators are mostly used in hydro power plants.
+Non Salient type rotor
+Non-salient pole rotors are cylindrical in shape having parallel slots on it to place rotor winding. It is made up of solid steel. Sometimes, they are also called as cylindrical rotor or drum rotor.
+Number of poles is usually 2 or 4.
+Cylindrical rotors are used in high speed electrical machines, usually 1500 RPM to 3000 RPM.
+Ex: Used in nuclear, gas and thermal power plants.
+Working principle
+The working principle of an alternator or AC generator is similar to the working principle of DC generator.
+“Whenever a conductor moves in a magnetic field, EMF gets induced across the conductor. If the close path is provided to the conductor, induced emf causes current to flow in the circuit.”
+Prepared by Balaram Das, EE & EEE Dept., GIET University, Gunupur Page 3
+The value of the generated emf depends on:
+(i) the number of turns in the coil.
+(ii) strength of the field.
+(iii) the speed at which the coil or magnetic field rotates.
